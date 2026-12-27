@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "hitechcloud": {
+      "type": "streamable-http",
+      "url": "https://mcp.hitechcloud.vn/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:HITECHCLOUD_TOKEN}"
+      },
+      "alwaysAllow": [],
+      "disabled": false,
+      "timeout": 60
+    }
+  }
+}
