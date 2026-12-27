@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/hitechcloudvn/hitechcloud-roo/schemas/roo-mcp.schema.json",
+  "title": "Roo Code mcp.json / mcp_settings.json (remote servers)",
+  "description": "Streamable HTTP entries as accepted by Roo Code 3.53 (src/services/mcp/McpHub.ts).",
+  "type": "object",
+  "required": ["mcpServers"],
+  "properties": {
+    "mcpServers": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["type", "url"],
+        "properties": {
+          "type": {"const": "streamable-http"},
+          "url": {"type": "string", "pattern": "^https://"},
+          "headers": {"type": "object", "additionalProperties": {"type": "string"}},
+          "alwaysAllow": {"type": "array", "items": {"type": "string"}},
+          "disabledTools": {"type": "array", "items": {"type": "string"}},
+          "disabled": {"type": "boolean"},
+          "timeout": {"type": "integer", "minimum": 1, "maximum": 3600},
+          "watchPaths": {"type": "array", "items": {"type": "string"}}
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}
