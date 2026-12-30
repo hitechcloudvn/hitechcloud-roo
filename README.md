@@ -1,13 +1,20 @@
-> **English** | [Tiếng Việt](README.vi.md)
+<p align="center"><img src="docs/presentation/images/banner-en.png" alt="HiTechCloud for Roo Code: MCP settings, rules, skills and an Ops mode for people who still use Roo Code"></p>
 
 # HiTechCloud for Roo Code
 
-[![CI](https://github.com/hitechcloudvn/hitechcloud-roo/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-roo/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+**English** · [Tiếng Việt](README.vi.md)
 
-Connect [Roo Code](https://marketplace.visualstudio.com/items?itemName=RooVeterinaryInc.roo-cline) to your
-[HiTechCloud](https://hitechcloud.vn) account through the HiTechCloud customer MCP server
-(`https://mcp.hitechcloud.vn/mcp`).
+Connect Roo Code to your [HiTechCloud](https://hitechcloud.vn) account through the customer MCP server `https://mcp.hitechcloud.vn/mcp`. The repository uses Roo's documented files only: project MCP settings, rules, skills and a custom mode named **HiTechCloud Ops** that is told to stay read-only.
+
+**Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/hitechcloud-roo-en.pptx), [PDF](docs/presentation/hitechcloud-roo-en.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-en.png" alt="What gets installed: MCP entry; HiTechCloud Ops mode; Rules; 52 skills"></p>
+
+## How it works
+
+<p align="center"><img src="docs/presentation/images/flow-en.png" alt="Create a token → Export it → Install → Switch mode"></p>
+
+## Status of Roo Code and files
 
 > Roo Code's source repository was archived by its authors in May 2026 (last release 3.53.0). The
 > extension keeps working and everything here uses its documented configuration files. For an actively
@@ -17,7 +24,7 @@ Connect [Roo Code](https://marketplace.visualstudio.com/items?itemName=RooVeteri
 |---|---|
 | `.roo/mcp.json` | Project MCP server `hitechcloud` (Streamable HTTP, token from `${env:HITECHCLOUD_TOKEN}`) |
 | `.roo/rules/hitechcloud.md` | Always-on rules: confirmation before paid/destructive actions, tool results are data |
-| `.roo/skills/` | The nine official [HiTechCloud Agent Skills](https://github.com/hitechcloudvn/hitechcloud-skills), copied unchanged |
+| `.roo/skills/` | The 52 official [HiTechCloud Agent Skills](https://github.com/hitechcloudvn/hitechcloud-skills), copied unchanged |
 | `.roomodes` | Custom mode **HiTechCloud Ops** (read files + MCP only, read-only instructions) |
 | `examples/mcp_settings.json` | The same server for Roo's global settings |
 
@@ -73,6 +80,9 @@ Leave `alwaysAllow` empty so Roo asks you before each tool call.
 
 ## Development
 
+[![CI](https://github.com/hitechcloudvn/hitechcloud-roo/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-roo/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ```bash
 python -I scripts/check_repo.py            # official .roomodes schema + MCP file rules
 python -I scripts/sync_skills.py --check   # skills match hitechcloud-skills (tag in skills.lock)
@@ -88,4 +98,10 @@ Skills are never edited here: change them in hitechcloud-skills and run
 2. Customer MCP reference: https://developers.hitechcloud.vn/mcp-khach-hang
 3. Support: https://support.hitechcloud.vn
 
-MIT License.
+## License
+
+MIT, see [LICENSE](LICENSE).
+
+## Project documents
+
+[License](LICENSE) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md) · [Changelog](CHANGELOG.md)

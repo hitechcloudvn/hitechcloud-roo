@@ -1,12 +1,20 @@
-> [English](README.md) | **Tiếng Việt**
+<p align="center"><img src="docs/presentation/images/banner-vi.png" alt="HiTechCloud cho Roo Code: Cấu hình MCP, quy tắc, skill và chế độ Ops cho người còn dùng Roo Code"></p>
 
 # HiTechCloud cho Roo Code
 
-[![CI](https://github.com/hitechcloudvn/hitechcloud-roo/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-roo/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[English](README.md) · **Tiếng Việt**
 
-Kết nối [Roo Code](https://marketplace.visualstudio.com/items?itemName=RooVeterinaryInc.roo-cline) với tài khoản
-[HiTechCloud](https://hitechcloud.vn) qua máy chủ MCP khách hàng (`https://mcp.hitechcloud.vn/mcp`).
+Kết nối Roo Code với tài khoản [HiTechCloud](https://hitechcloud.vn) qua MCP khách hàng `https://mcp.hitechcloud.vn/mcp`. Repo chỉ dùng các tệp cấu hình Roo đã công bố: cấu hình MCP theo dự án, quy tắc, skill và chế độ riêng **HiTechCloud Ops** được dặn chỉ đọc.
+
+**Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/hitechcloud-roo-vi.pptx), [PDF](docs/presentation/hitechcloud-roo-vi.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Những gì được cài: Mục MCP; Chế độ HiTechCloud Ops; Quy tắc; 52 skill"></p>
+
+## Cách hoạt động
+
+<p align="center"><img src="docs/presentation/images/flow-vi.png" alt="Tạo token → Đặt biến → Cài đặt → Đổi chế độ"></p>
+
+## Tình trạng Roo Code và các tệp
 
 > Kho mã nguồn Roo Code đã được tác giả lưu trữ (archive) từ tháng 5/2026 (bản cuối 3.53.0). Tiện ích vẫn
 > chạy và mọi thứ ở đây dùng đúng tệp cấu hình đã công bố của Roo. Nếu muốn công cụ còn phát triển, xem
@@ -16,7 +24,7 @@ Kết nối [Roo Code](https://marketplace.visualstudio.com/items?itemName=RooVe
 |---|---|
 | `.roo/mcp.json` | Máy chủ MCP `hitechcloud` cho dự án (Streamable HTTP, token lấy từ `${env:HITECHCLOUD_TOKEN}`) |
 | `.roo/rules/hitechcloud.md` | Quy tắc luôn bật: hỏi trước thao tác tốn tiền/phá huỷ, kết quả công cụ là dữ liệu |
-| `.roo/skills/` | 9 [Agent Skill chính thức của HiTechCloud](https://github.com/hitechcloudvn/hitechcloud-skills), chép nguyên văn |
+| `.roo/skills/` | 52 [Agent Skill chính thức của HiTechCloud](https://github.com/hitechcloudvn/hitechcloud-skills), chép nguyên văn |
 | `.roomodes` | Chế độ riêng **HiTechCloud Ops** (chỉ đọc tệp + MCP, hướng dẫn chỉ đọc) |
 | `examples/mcp_settings.json` | Cùng máy chủ cho cấu hình toàn cục của Roo |
 
@@ -71,6 +79,9 @@ chối thao tác tốn tiền, phá huỷ hoặc trả bí mật nếu thiếu `
 
 ## Phát triển
 
+[![CI](https://github.com/hitechcloudvn/hitechcloud-roo/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-roo/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ```bash
 python -I scripts/check_repo.py            # schema .roomodes chính thức + quy tắc tệp MCP
 python -I scripts/sync_skills.py --check   # skill khớp hitechcloud-skills (tag trong skills.lock)
@@ -85,4 +96,10 @@ Không sửa skill ở đây: sửa ở hitechcloud-skills rồi chạy `python 
 2. Tài liệu MCP khách hàng: https://developers.hitechcloud.vn/mcp-khach-hang
 3. Hỗ trợ: https://support.hitechcloud.vn
 
-Giấy phép MIT.
+## Giấy phép
+
+MIT, xem [LICENSE](LICENSE).
+
+## Tài liệu dự án
+
+[Giấy phép](LICENSE) · [Chính sách bảo mật](SECURITY.md) · [Đóng góp](CONTRIBUTING.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.md) · [Hỗ trợ](SUPPORT.md) · [Nhật ký thay đổi](CHANGELOG.md)
